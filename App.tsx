@@ -28,7 +28,7 @@ const App: React.FC = () => {
 
       {/* Objectif Pulse / Serre Representation - SECTION MASQUÉE */}
       {/* <section id="serre" className="py-24 bg-gradient-to-t from-christmas-dark to-black/40 relative overflow-hidden">
-        <div className="absolute top-0 left-0 w-full h-full bg-[url('public/pictures/journee_pulse.jpg')] bg-cover opacity-10"></div>
+        <div className="absolute top-0 left-0 w-full h-full bg-[url('/pictures/journee_pulse.JPG')] bg-cover opacity-10"></div>
         <div className="max-w-5xl mx-auto text-center relative z-10 px-6">
           <h2 className="font-serif text-5xl text-christmas-cream mb-6">L'objectif</h2>
           <p className="text-xl text-gray-400 font-light mb-12 max-w-2xl mx-auto">

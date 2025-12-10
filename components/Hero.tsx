@@ -22,7 +22,7 @@ const Hero: React.FC = () => {
         {/* Image Hero */}
         <div className="mb-8 flex justify-center">
           <img 
-            src="public/pictures/boule.jpg" 
+            src="/pictures/boule.jpg" 
             alt="Boule de Noël personnalisée" 
             className="rounded-2xl shadow-2xl border-2 border-christmas-gold/30 max-w-md w-full opacity-90 hover:opacity-100 transition-opacity"
           />

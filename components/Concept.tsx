@@ -81,7 +81,7 @@ const Concept: React.FC = () => {
         <div className="mt-24 glass-panel rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-10 border-christmas-gold/20">
             <div className="w-full md:w-1/2">
                  <img 
-                    src="public/pictures/journee_pulse.jpg" 
+                    src="/pictures/journee_pulse.JPG" 
                     alt="Enfants jouant ensemble" 
                     className="rounded-xl shadow-2xl border-2 border-christmas-gold/20 opacity-90 hover:opacity-100 transition-opacity"
                  />
